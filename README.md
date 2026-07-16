@@ -78,19 +78,6 @@ Amazon Polly    Amazon S3    DynamoDB
 7. Dashboard displays all stories in real time.
 
 ---
-
-## 📸 Screenshots
-
-- Home Page
-- Create Story
-- Story Library
-- Dashboard
-- Audio Player
-
-(Add your screenshots here.)
-
----
-
 ## 🚀 Future Enhancements
 
 - User Authentication (Amazon Cognito)
